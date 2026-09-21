@@ -1,21 +1,13 @@
-# ntp.br servers
+# ntp.br servers with NTS support
+server a.st1.ntp.br iburst nts
+server c.st1.ntp.br iburst nts
+server d.st1.ntp.br iburst nts
+server e.st1.ntp.br iburst nts
 
-# servers with nts support
-# a.st1.ntp.br
-server 200.160.7.186 iburst
-# b.st1.ntp.br
-server 201.49.148.135 iburst
-# c.st1.ntp.br
-server 200.186.125.195 iburst
-# d.st1.ntp.br
-server 200.20.186.76 iburst
-# gps.ntp.br
-server 200.160.7.193 iburst
+server a.ntp.br iburst nts
+server b.ntp.br iburst nts
+server c.ntp.br iburst nts
 
-# servers without nts support
-# a.ntp.br
-server 200.160.0.8 iburst
-# b.ntp.br
-server 200.189.40.8 iburst
-# c.ntp.br
-server 200.192.232.8 iburst
+server gps.nu.ntp.br iburst nts
+server gps.jd.ntp.br iburst nts
+server gps.ce.ntp.br iburst nts
