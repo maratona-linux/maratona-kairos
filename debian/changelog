@@ -1,3 +1,10 @@
+maratona-kairos (20260921) noble; urgency=medium
+
+  * Update the NutellaBoot server
+  * Update ntp.br servers with the recommended list
+
+ -- Davi Antônio da Silva Santos <antoniossdavi@gmail.com>  Mon, 21 Sep 2026 00:27:20 -0300
+
 maratona-kairos (20240530) noble; urgency=medium
 
   * Migrate package to Ubuntu noble 24.04
